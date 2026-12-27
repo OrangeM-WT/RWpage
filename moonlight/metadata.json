@@ -1,0 +1,6 @@
+{
+  "name": "고요 — 2026 현대 무속 AI 챗 소개",
+  "description": "2026년 대한민국을 배경으로 성수청, 청령관, 카페 고요의 백씨 가문과 도깨비 월영이 얽히는 현대 무속·민간신앙 AI 챗 세계관 및 등장인물 소개 페이지",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
