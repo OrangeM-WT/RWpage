@@ -45,8 +45,8 @@ export const INITIAL_WORKS: WorkItem[] = [
     synopsis:
       '어느 날부터 보이면 안 될 것들이 보이기 시작했다. 무당과 무속신앙, 도깨비와 귀신이 밤의 이면에서 교차하는 어반 현대 판타지 스토리 작품입니다.',
     characters: [],
-    introPageUrl: '',
-    chatUrl: '',
+    introPageUrl: 'https://rwpagemoon.vercel.app/',
+    chatUrl: 'https://crack.wrtn.ai/detail/6b31224dc697005ec6d15938',
     platformName: '크랙',
     coverImage: '/assets/aistudio/_____1________2202b3ca.webp',
     isFeatured: true,
