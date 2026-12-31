@@ -36,7 +36,7 @@ export const INITIAL_WORKS: WorkItem[] = [
     id: 'work-wolhasinrok-1',
     catalogNumber: '08',
     type: WorkType.Story,
-    title: '월하신록 1부：밤의 이면',
+    title: '카페 기담록：월하신록 1부',
     tagline: '어느날부터 보이면 안될 것들이 보이기 시작했다',
     genre: WorkGenre.ModernFantasy,
     year: 2026,
@@ -219,8 +219,8 @@ export const INITIAL_VIDEOS: VideoItem[] = [];
 export const INITIAL_GALLERY_IMAGES: GalleryImageItem[] = [
   {
     id: 'img-wolhasinrok-1',
-    title: '월하신록 1부：밤의 이면 공식 표지',
-    workTitle: '월하신록 1부：밤의 이면',
+    title: '카페 기담록：월하신록 1부 공식 표지',
+    workTitle: '카페 기담록：월하신록 1부',
     caption: '어느날부터 보이면 안될 것들이 보이기 시작했다',
     imageUrl: '/assets/aistudio/_____1________2202b3ca.webp',
     year: 2026,
@@ -291,7 +291,7 @@ export const INITIAL_ROADMAP: RoadmapItem[] = [
   {
     id: 'road-1',
     quarter: '2026 Q4',
-    title: '《고백성공 O or X》 · 《수상한 알바：산타 컴퍼니》 · 《서브남주를 구하는 방법》 · 《월하신록 1부：밤의 이면》 공개',
+    title: '《고백성공 O or X》 · 《수상한 알바：산타 컴퍼니》 · 《서브남주를 구하는 방법》 · 《카페 기담록：월하신록 1부》 공개',
     genre: WorkGenre.ModernFantasy,
     summary: '현대 청춘 로맨스, 현대 판타지, 로맨스 판타지 스토리 작품을 공개했습니다.',
     stage: RoadmapStage.Completed,
